@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-18 16:22",
-  "event_data_updated_at": "2026-11-18 16:19",
+  "generated_at": "2026-12-02 13:57",
+  "event_data_updated_at": "2026-12-02 13:51",
   "scope": "FIRST 2027 官方队伍目录中地区字段为 China 的队伍",
   "source": "https://frc-events.firstinspires.org/2027/allteams"
  },
@@ -24,7 +24,8 @@
    "organization": "High School affiliated to Shanghai Jiao Tong University",
    "location": "Shanghai, Shanghai, China",
    "event_codes": [
-    "CNGU2"
+    "CNGU2",
+    "NYN2"
    ],
    "epa": 42.5
   },
@@ -370,6 +371,7 @@
    "organization": "Diocesan Boys' School Innovation",
    "location": "131 Argyle St. KLN, Hong Kong, China",
    "event_codes": [
+    "AUSC",
     "CNGU2"
    ],
    "epa": 199.85
@@ -528,6 +530,7 @@
    "organization": "Hongwen School",
    "location": "Qingdao, Shandong, China",
    "event_codes": [
+    "CNGU1",
     "CNGU2"
    ],
    "epa": null
@@ -556,7 +559,7 @@
   },
   {
    "team": 12345,
-   "name": "1 to 5",
+   "name": "67",
    "organization": "Family/Community",
    "location": "Jinan, Shandong, China",
    "event_codes": [
