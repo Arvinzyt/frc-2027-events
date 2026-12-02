@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-11-18 16:19",
+  "generated_at": "2026-12-02 13:51",
   "event_count_2027": 61,
   "event_count_2026": 56,
   "new_event_count": 11,
   "week_changed_count": 19,
   "discontinued_count": 6,
-  "total_registered": 2418,
+  "total_registered": 2481,
   "sources": [
    "https://frc-events.firstinspires.org/2027/Events/EventList?filter=REG",
    "FIRST 各赛区页面（2027 报名名单）",
@@ -223,19 +223,19 @@
    "location": "Colorado Springs, CO USA",
    "date_start": "3/4/2027",
    "date_range": "3/4 to 3/7",
-   "capacity": 29,
-   "registered": 29,
+   "capacity": 31,
+   "registered": 31,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 1,
    "location_2026": "Colorado Springs, CO USA",
    "epa": {
-    "registered": 29,
-    "with_epa": 28,
+    "registered": 31,
+    "with_epa": 30,
     "max": 230.05,
-    "top8_avg": 141.76,
-    "top24_avg": 75.25,
-    "mean": 67.29,
+    "top8_avg": 160.85,
+    "top24_avg": 83.56,
+    "mean": 71.33,
     "median": 47.52
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
@@ -244,6 +244,11 @@
      "team": 4499,
      "name": "The Highlanders",
      "epa": 230.05
+    },
+    {
+     "team": 4481,
+     "name": "Team Rembrandts",
+     "epa": 213.97
     },
     {
      "team": 9068,
@@ -326,6 +331,11 @@
      "epa": 43.12
     },
     {
+     "team": 3646,
+     "name": "INTEGRA BAHCESEHIR",
+     "epa": 41.85
+    },
+    {
      "team": 3166,
      "name": "Rooks",
      "epa": 39.33
@@ -395,19 +405,19 @@
    "date_start": "3/3/2027",
    "date_range": "3/3 to 3/6",
    "capacity": 46,
-   "registered": 46,
+   "registered": 45,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 1,
    "location_2026": "Duluth, MN USA",
    "epa": {
-    "registered": 46,
-    "with_epa": 46,
+    "registered": 45,
+    "with_epa": 45,
     "max": 159.13,
     "top8_avg": 134.07,
-    "top24_avg": 92.72,
-    "mean": 62.95,
-    "median": 47.95
+    "top24_avg": 92.34,
+    "mean": 63.14,
+    "median": 46.39
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -495,11 +505,6 @@
      "team": 4009,
      "name": "DNA Robotics",
      "epa": 54.54
-    },
-    {
-     "team": 2181,
-     "name": "GEARS",
-     "epa": 54.4
     },
     {
      "team": 7797,
@@ -651,19 +656,19 @@
    "date_start": "3/3/2027",
    "date_range": "3/3 to 3/6",
    "capacity": 43,
-   "registered": 39,
+   "registered": 41,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 1,
    "location_2026": "Duluth, MN USA",
    "epa": {
-    "registered": 39,
-    "with_epa": 38,
+    "registered": 41,
+    "with_epa": 39,
     "max": 184.74,
     "top8_avg": 151.72,
-    "top24_avg": 80.33,
-    "mean": 55.97,
-    "median": 27.16
+    "top24_avg": 81.63,
+    "mean": 55.93,
+    "median": 28.12
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -726,6 +731,11 @@
      "team": 3267,
      "name": "Mariner Robotics",
      "epa": 57.51
+    },
+    {
+     "team": 2181,
+     "name": "GEARS",
+     "epa": 54.4
     },
     {
      "team": 2855,
@@ -861,6 +871,11 @@
      "team": 8173,
      "name": "",
      "epa": null
+    },
+    {
+     "team": 12559,
+     "name": "",
+     "epa": null
     }
    ]
   },
@@ -872,19 +887,19 @@
    "date_start": "3/3/2027",
    "date_range": "3/3 to 3/6",
    "capacity": 35,
-   "registered": 34,
+   "registered": 35,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 1,
    "location_2026": "Winona, MN USA",
    "epa": {
-    "registered": 34,
-    "with_epa": 34,
+    "registered": 35,
+    "with_epa": 35,
     "max": 196.88,
     "top8_avg": 164.06,
-    "top24_avg": 98.31,
-    "mean": 74.62,
-    "median": 63.98
+    "top24_avg": 99.49,
+    "mean": 74.22,
+    "median": 62.48
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -989,6 +1004,11 @@
      "epa": 60.64
     },
     {
+     "team": 2549,
+     "name": "Millerbots",
+     "epa": 60.64
+    },
+    {
      "team": 4215,
      "name": "TRIBOTS",
      "epa": 50.49
@@ -1067,20 +1087,20 @@
    "location": "Monterrey, MEX Mexico",
    "date_start": "3/3/2027",
    "date_range": "3/3 to 3/6",
-   "capacity": 35,
-   "registered": 35,
+   "capacity": 36,
+   "registered": 36,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 2,
    "location_2026": "Monterrey, MEX Mexico",
    "epa": {
-    "registered": 35,
-    "with_epa": 32,
+    "registered": 36,
+    "with_epa": 33,
     "max": 193.51,
     "top8_avg": 137.47,
-    "top24_avg": 70.52,
-    "mean": 55.79,
-    "median": 34.7
+    "top24_avg": 70.6,
+    "mean": 54.79,
+    "median": 33.53
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -1195,6 +1215,11 @@
      "epa": 23.18
     },
     {
+     "team": 6170,
+     "name": "Prepa Tecmilenio Vitronik",
+     "epa": 22.92
+    },
+    {
      "team": 8293,
      "name": "Prepa Tecmilenio - Startech",
      "epa": 22.59
@@ -1269,19 +1294,19 @@
    "date_start": "3/3/2027",
    "date_range": "3/3 to 3/6",
    "capacity": 40,
-   "registered": 40,
+   "registered": 38,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 1,
    "location_2026": "Enid, OK USA",
    "epa": {
-    "registered": 40,
-    "with_epa": 40,
+    "registered": 38,
+    "with_epa": 38,
     "max": 256.51,
     "top8_avg": 171.55,
     "top24_avg": 96.96,
-    "mean": 69.65,
-    "median": 52.85
+    "mean": 71.66,
+    "median": 53.3
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -1411,11 +1436,6 @@
      "epa": 44.66
     },
     {
-     "team": 1997,
-     "name": "STAGROBOTICS",
-     "epa": 44.16
-    },
-    {
      "team": 4523,
      "name": "MCROBO",
      "epa": 43.96
@@ -1466,11 +1486,6 @@
      "epa": 20.35
     },
     {
-     "team": 9472,
-     "name": "K2C",
-     "epa": 18.7
-    },
-    {
      "team": 2410,
      "name": "Blue Valley CAPS Metal Mustangs",
      "epa": 12.58
@@ -1504,10 +1519,10 @@
     "registered": 30,
     "with_epa": 26,
     "max": 259.05,
-    "top8_avg": 155.55,
-    "top24_avg": 78.21,
-    "mean": 73.17,
-    "median": 36.84
+    "top8_avg": 154.13,
+    "top24_avg": 74.02,
+    "mean": 68.84,
+    "median": 35.98
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -1540,11 +1555,6 @@
      "team": 1108,
      "name": "Panther Robotics",
      "epa": 120.98
-    },
-    {
-     "team": 8808,
-     "name": "SWLA Tech Pirates",
-     "epa": 117.98
     },
     {
      "team": 5454,
@@ -1642,6 +1652,11 @@
      "epa": 8.09
     },
     {
+     "team": 5437,
+     "name": "Rocky Balboabots",
+     "epa": 5.36
+    },
+    {
      "team": 3895,
      "name": "",
      "epa": null
@@ -1670,23 +1685,28 @@
    "location": "Cambridge Park, NSW Australia",
    "date_start": "3/11/2027",
    "date_range": "3/11 to 3/14",
-   "capacity": 39,
-   "registered": 39,
+   "capacity": 41,
+   "registered": 42,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 2,
    "location_2026": "Cambridge Park, NSW Australia",
    "epa": {
-    "registered": 39,
-    "with_epa": 33,
-    "max": 157.88,
-    "top8_avg": 106.56,
-    "top24_avg": 53.81,
-    "mean": 40.82,
-    "median": 22.07
+    "registered": 42,
+    "with_epa": 35,
+    "max": 199.85,
+    "top8_avg": 123.53,
+    "top24_avg": 63.3,
+    "mean": 46.09,
+    "median": 22.21
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
+    {
+     "team": 10131,
+     "name": "Royal Turtles",
+     "epa": 199.85
+    },
     {
      "team": 5584,
      "name": "ICRobotics",
@@ -1721,6 +1741,11 @@
      "team": 4613,
      "name": "Barker Redbacks",
      "epa": 88.29
+    },
+    {
+     "team": 6083,
+     "name": "Overlooking",
+     "epa": 66.11
     },
     {
      "team": 6996,
@@ -1881,6 +1906,11 @@
      "team": 12556,
      "name": "",
      "epa": null
+    },
+    {
+     "team": 12560,
+     "name": "",
+     "epa": null
     }
    ]
   },
@@ -1892,13 +1922,13 @@
    "date_start": "3/11/2027",
    "date_range": "3/11 to 3/14",
    "capacity": 34,
-   "registered": 33,
+   "registered": 34,
    "status": "new_2027",
    "data_status": "registered",
    "week_2026": null,
    "location_2026": null,
    "epa": {
-    "registered": 33,
+    "registered": 34,
     "with_epa": 23,
     "max": 217.05,
     "top8_avg": 133.69,
@@ -2040,6 +2070,11 @@
     },
     {
      "team": 12052,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12088,
      "name": "",
      "epa": null
     },
@@ -2264,13 +2299,13 @@
    "date_start": "3/10/2027",
    "date_range": "3/10 to 3/13",
    "capacity": 48,
-   "registered": 47,
+   "registered": 48,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 4,
    "location_2026": "St. Louis, MO USA",
    "epa": {
-    "registered": 47,
+    "registered": 48,
     "with_epa": 44,
     "max": 256.0,
     "top8_avg": 137.19,
@@ -2512,6 +2547,11 @@
     },
     {
      "team": 7747,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12040,
      "name": "",
      "epa": null
     }
@@ -3032,18 +3072,18 @@
    "date_start": "3/17/2027",
    "date_range": "3/17 to 3/20",
    "capacity": 40,
-   "registered": 38,
+   "registered": 40,
    "status": "new_2027",
    "data_status": "registered",
    "week_2026": null,
    "location_2026": null,
    "epa": {
-    "registered": 38,
-    "with_epa": 38,
+    "registered": 40,
+    "with_epa": 40,
     "max": 242.86,
-    "top8_avg": 127.72,
-    "top24_avg": 69.67,
-    "mean": 49.48,
+    "top8_avg": 129.63,
+    "top24_avg": 72.27,
+    "mean": 49.53,
     "median": 28.44
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
@@ -3077,6 +3117,11 @@
      "team": 6352,
      "name": "LAUNCH TEAM",
      "epa": 98.98
+    },
+    {
+     "team": 7425,
+     "name": "Green Valley Robotics",
+     "epa": 86.66
     },
     {
      "team": 2403,
@@ -3214,6 +3259,11 @@
      "epa": 15.18
     },
     {
+     "team": 10905,
+     "name": "Team LOVE",
+     "epa": 14.53
+    },
+    {
      "team": 9704,
      "name": "IgKnighted",
      "epa": 13.03
@@ -3248,19 +3298,19 @@
    "date_start": "3/18/2027",
    "date_range": "3/18 to 3/21",
    "capacity": 46,
-   "registered": 37,
+   "registered": 46,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 1,
    "location_2026": "São Paulo, SP Brazil",
    "epa": {
-    "registered": 37,
-    "with_epa": 34,
+    "registered": 46,
+    "with_epa": 43,
     "max": 122.96,
-    "top8_avg": 84.04,
-    "top24_avg": 52.24,
-    "mean": 40.15,
-    "median": 34.42
+    "top8_avg": 92.87,
+    "top24_avg": 61.83,
+    "mean": 41.02,
+    "median": 37.6
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -3268,6 +3318,11 @@
      "team": 7565,
      "name": "SESI SENAI ROBONÁTICOS",
      "epa": 122.96
+    },
+    {
+     "team": 7563,
+     "name": "SESI SENAI MEGAZORD",
+     "epa": 120.66
     },
     {
      "team": 10291,
@@ -3288,6 +3343,11 @@
      "team": 9047,
      "name": "TECHMAKER ROBOTICS",
      "epa": 78.57
+    },
+    {
+     "team": 7567,
+     "name": "SESI SENAI OCTOPUS",
+     "epa": 75.82
     },
     {
      "team": 9175,
@@ -3335,14 +3395,34 @@
      "epa": 45.31
     },
     {
+     "team": 9168,
+     "name": "AGROBOT",
+     "epa": 44.6
+    },
+    {
      "team": 9066,
      "name": "Cavalo Vendado",
      "epa": 40.63
     },
     {
+     "team": 9050,
+     "name": "Tucanus",
+     "epa": 39.95
+    },
+    {
+     "team": 9460,
+     "name": "SESI SENAI STEEL BULLS",
+     "epa": 39.4
+    },
+    {
      "team": 9461,
      "name": "SESI SENAI MecaChronos",
      "epa": 38.46
+    },
+    {
+     "team": 10466,
+     "name": "Federal Force",
+     "epa": 37.6
     },
     {
      "team": 10917,
@@ -3380,6 +3460,11 @@
      "epa": 18.5
     },
     {
+     "team": 8882,
+     "name": "INFINITY BR",
+     "epa": 18.48
+    },
+    {
      "team": 9218,
      "name": "Alpha #9218",
      "epa": 16.44
@@ -3405,6 +3490,11 @@
      "epa": 14.59
     },
     {
+     "team": 8066,
+     "name": "WOLF ARMY ROBOTICS",
+     "epa": 11.96
+    },
+    {
      "team": 9302,
      "name": "PARATECH FRC",
      "epa": 11.78
@@ -3418,6 +3508,11 @@
      "team": 8276,
      "name": "OPTRON#8276",
      "epa": 10.26
+    },
+    {
+     "team": 9219,
+     "name": "Nine Tails",
+     "epa": 10.1
     },
     {
      "team": 9163,
@@ -3659,20 +3754,20 @@
    "location": "Orlando, FL USA",
    "date_start": "3/17/2027",
    "date_range": "3/17 to 3/20",
-   "capacity": 53,
-   "registered": 53,
+   "capacity": 55,
+   "registered": 55,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 3,
    "location_2026": "Orlando, FL USA",
    "epa": {
-    "registered": 53,
-    "with_epa": 47,
+    "registered": 55,
+    "with_epa": 48,
     "max": 196.87,
     "top8_avg": 126.43,
     "top24_avg": 79.77,
-    "mean": 50.66,
-    "median": 34.29
+    "mean": 50.11,
+    "median": 33.89
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -3847,6 +3942,11 @@
      "epa": 26.69
     },
     {
+     "team": 11363,
+     "name": "Pickle Squad",
+     "epa": 24.29
+    },
+    {
      "team": 11282,
      "name": "Tri-Force",
      "epa": 22.76
@@ -3940,6 +4040,11 @@
      "team": 12417,
      "name": "",
      "epa": null
+    },
+    {
+     "team": 12575,
+     "name": "",
+     "epa": null
     }
    ]
   },
@@ -3950,20 +4055,20 @@
    "location": "Honolulu, HI USA",
    "date_start": "3/18/2027",
    "date_range": "3/18 to 3/21",
-   "capacity": 33,
-   "registered": 33,
+   "capacity": 35,
+   "registered": 35,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 3,
    "location_2026": "Honolulu, HI USA",
    "epa": {
-    "registered": 33,
-    "with_epa": 28,
+    "registered": 35,
+    "with_epa": 30,
     "max": 233.36,
-    "top8_avg": 123.56,
-    "top24_avg": 67.4,
-    "mean": 58.58,
-    "median": 37.14
+    "top8_avg": 123.86,
+    "top24_avg": 70.88,
+    "mean": 58.68,
+    "median": 37.69
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -4003,6 +4108,11 @@
      "epa": 88.29
     },
     {
+     "team": 4253,
+     "name": "Raid Zero",
+     "epa": 81.96
+    },
+    {
      "team": 2438,
      "name": "'Iobotics",
      "epa": 79.58
@@ -4031,6 +4141,11 @@
      "team": 6702,
      "name": "PrepaTec - StingBots",
      "epa": 54.91
+    },
+    {
+     "team": 2853,
+     "name": "Hot Spot Robotics",
+     "epa": 38.04
     },
     {
      "team": 3008,
@@ -4142,13 +4257,13 @@
    "date_start": "3/17/2027",
    "date_range": "3/17 to 3/20",
    "capacity": 34,
-   "registered": 26,
+   "registered": 27,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 3,
    "location_2026": "Peoria, IL USA",
    "epa": {
-    "registered": 26,
+    "registered": 27,
     "with_epa": 26,
     "max": 285.04,
     "top8_avg": 140.18,
@@ -4287,6 +4402,11 @@
      "team": 2039,
      "name": "Rockford Robotics",
      "epa": 10.09
+    },
+    {
+     "team": 12425,
+     "name": "",
+     "epa": null
     }
    ]
   },
@@ -4297,20 +4417,20 @@
    "location": "Shawnee, KS USA",
    "date_start": "3/17/2027",
    "date_range": "3/17 to 3/20",
-   "capacity": 36,
-   "registered": 36,
+   "capacity": 39,
+   "registered": 39,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 3,
    "location_2026": "Shawnee, KS USA",
    "epa": {
-    "registered": 36,
-    "with_epa": 36,
+    "registered": 39,
+    "with_epa": 38,
     "max": 171.78,
     "top8_avg": 111.62,
-    "top24_avg": 75.15,
-    "mean": 57.31,
-    "median": 54.38
+    "top24_avg": 75.49,
+    "mean": 56.24,
+    "median": 52.73
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -4415,6 +4535,11 @@
      "epa": 51.55
     },
     {
+     "team": 1997,
+     "name": "STAGROBOTICS",
+     "epa": 44.16
+    },
+    {
      "team": 1847,
      "name": "WRATH",
      "epa": 42.64
@@ -4443,6 +4568,11 @@
      "team": 1764,
      "name": "Liberty Robotics",
      "epa": 29.98
+    },
+    {
+     "team": 11171,
+     "name": "Hi Gear",
+     "epa": 29.78
     },
     {
      "team": 5119,
@@ -4493,6 +4623,11 @@
      "team": 1994,
      "name": "Quixote",
      "epa": 9.07
+    },
+    {
+     "team": 11817,
+     "name": "",
+     "epa": null
     }
    ]
   },
@@ -4503,20 +4638,20 @@
    "location": "Laurel, MS USA",
    "date_start": "3/17/2027",
    "date_range": "3/17 to 3/20",
-   "capacity": 39,
-   "registered": 39,
+   "capacity": 43,
+   "registered": 43,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 3,
    "location_2026": "Laurel, MS USA",
    "epa": {
-    "registered": 39,
-    "with_epa": 38,
+    "registered": 43,
+    "with_epa": 42,
     "max": 256.51,
     "top8_avg": 150.41,
     "top24_avg": 98.09,
-    "mean": 69.03,
-    "median": 62.44
+    "mean": 63.92,
+    "median": 42.86
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -4641,6 +4776,11 @@
      "epa": 41.32
     },
     {
+     "team": 10943,
+     "name": "WJH RoboStangs",
+     "epa": 34.28
+    },
+    {
      "team": 9405,
      "name": "RouxBots",
      "epa": 33.84
@@ -4691,6 +4831,11 @@
      "epa": 15.26
     },
     {
+     "team": 11345,
+     "name": "Long Beach RoboBearcats",
+     "epa": 11.23
+    },
+    {
      "team": 5863,
      "name": "Hypercubed",
      "epa": 11.22
@@ -4701,9 +4846,19 @@
      "epa": 9.52
     },
     {
+     "team": 11343,
+     "name": "SoulCity Circuits (JPS Robotics)",
+     "epa": 8.96
+    },
+    {
      "team": 10550,
      "name": "35 Soaring Roneagles",
      "epa": 8.72
+    },
+    {
+     "team": 10309,
+     "name": "Jayhawks Robotics",
+     "epa": 7.31
     },
     {
      "team": 9309,
@@ -4724,20 +4879,20 @@
    "location": "Torreón, COA Mexico",
    "date_start": "3/17/2027",
    "date_range": "3/17 to 3/20",
-   "capacity": 31,
-   "registered": 31,
+   "capacity": 36,
+   "registered": 36,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 4,
    "location_2026": "Torreón, COA Mexico",
    "epa": {
-    "registered": 31,
-    "with_epa": 30,
+    "registered": 36,
+    "with_epa": 35,
     "max": 208.63,
-    "top8_avg": 105.97,
-    "top24_avg": 50.58,
-    "mean": 41.95,
-    "median": 24.88
+    "top8_avg": 110.15,
+    "top24_avg": 55.5,
+    "mean": 41.53,
+    "median": 25.41
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -4772,9 +4927,19 @@
      "epa": 73.84
     },
     {
+     "team": 2283,
+     "name": "Panteras",
+     "epa": 69.87
+    },
+    {
      "team": 9499,
      "name": "KANARITECH - FRESNILLO PLC",
      "epa": 41.89
+    },
+    {
+     "team": 5705,
+     "name": "DESERT EAGLES - JOHN DEERE",
+     "epa": 37.5
     },
     {
      "team": 5312,
@@ -4782,9 +4947,19 @@
      "epa": 36.38
     },
     {
+     "team": 9120,
+     "name": "Silverbot - Fresnillo PLC",
+     "epa": 34.46
+    },
+    {
      "team": 4603,
      "name": "Forza One - Peñoles",
      "epa": 33.48
+    },
+    {
+     "team": 6896,
+     "name": "CABOTS - Fresnillo PLC - Conalep Caborca",
+     "epa": 31.62
     },
     {
      "team": 4401,
@@ -4835,6 +5010,11 @@
      "team": 7653,
      "name": "Minebots 7653 - Fresnillo PLC -CECyTE 18 Ciénega",
      "epa": 23.12
+    },
+    {
+     "team": 7687,
+     "name": "Corcebots - Peñoles",
+     "epa": 21.64
     },
     {
      "team": 6199,
@@ -5172,19 +5352,19 @@
    "date_start": "3/17/2027",
    "date_range": "3/17 to 3/20",
    "capacity": 53,
-   "registered": 43,
+   "registered": 44,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 3,
    "location_2026": "Cleveland, OH USA",
    "epa": {
-    "registered": 43,
-    "with_epa": 42,
+    "registered": 44,
+    "with_epa": 43,
     "max": 295.14,
     "top8_avg": 165.07,
-    "top24_avg": 92.02,
-    "mean": 63.6,
-    "median": 38.95
+    "top24_avg": 93.73,
+    "mean": 63.95,
+    "median": 39.46
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -5242,6 +5422,11 @@
      "team": 2603,
      "name": "Steel Stingers",
      "epa": 78.91
+    },
+    {
+     "team": 862,
+     "name": "Lightning Robotics",
+     "epa": 78.67
     },
     {
      "team": 4121,
@@ -5413,19 +5598,19 @@
    "date_start": "3/17/2027",
    "date_range": "3/17 to 3/20",
    "capacity": 51,
-   "registered": 44,
+   "registered": 45,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 3,
    "location_2026": "Pittsburgh, PA USA",
    "epa": {
-    "registered": 44,
-    "with_epa": 42,
+    "registered": 45,
+    "with_epa": 43,
     "max": 194.88,
     "top8_avg": 136.44,
     "top24_avg": 88.59,
-    "mean": 60.73,
-    "median": 42.1
+    "mean": 60.04,
+    "median": 40.05
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -5568,6 +5753,11 @@
      "team": 1279,
      "name": "Cold Fusion",
      "epa": 33.72
+    },
+    {
+     "team": 709,
+     "name": "Femme Tech Fatale",
+     "epa": 30.89
     },
     {
      "team": 3484,
@@ -5905,19 +6095,19 @@
    "date_start": "3/19/2027",
    "date_range": "3/19 to 3/21",
    "capacity": 38,
-   "registered": 38,
+   "registered": 33,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 6,
    "location_2026": "Etimesgut / Ankara, 06 Türkiye",
    "epa": {
-    "registered": 38,
-    "with_epa": 23,
+    "registered": 33,
+    "with_epa": 22,
     "max": 184.46,
     "top8_avg": 98.0,
-    "top24_avg": 45.68,
-    "mean": 45.68,
-    "median": 27.99
+    "top24_avg": 46.0,
+    "mean": 46.0,
+    "median": 26.31
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -5972,19 +6162,9 @@
      "epa": 30.77
     },
     {
-     "team": 9502,
-     "name": "Idigna",
-     "epa": 28.16
-    },
-    {
      "team": 10142,
      "name": "ANDROMEDA",
      "epa": 27.99
-    },
-    {
-     "team": 8828,
-     "name": "EAL Robotics",
-     "epa": 25.27
     },
     {
      "team": 10576,
@@ -6005,6 +6185,11 @@
      "team": 8795,
      "name": "The Chaotics",
      "epa": 14.88
+    },
+    {
+     "team": 10180,
+     "name": "ÇOROBOT",
+     "epa": 14.86
     },
     {
      "team": 10216,
@@ -6037,16 +6222,6 @@
      "epa": -1.32
     },
     {
-     "team": 8310,
-     "name": "",
-     "epa": null
-    },
-    {
-     "team": 10058,
-     "name": "",
-     "epa": null
-    },
-    {
      "team": 11705,
      "name": "",
      "epa": null
@@ -6072,7 +6247,7 @@
      "epa": null
     },
     {
-     "team": 11958,
+     "team": 11972,
      "name": "",
      "epa": null
     },
@@ -6087,17 +6262,7 @@
      "epa": null
     },
     {
-     "team": 12410,
-     "name": "",
-     "epa": null
-    },
-    {
      "team": 12414,
-     "name": "",
-     "epa": null
-    },
-    {
-     "team": 12449,
      "name": "",
      "epa": null
     },
@@ -6603,13 +6768,13 @@
    "date_start": "3/24/2027",
    "date_range": "3/24 to 3/27",
    "capacity": 38,
-   "registered": 35,
+   "registered": 36,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 4,
    "location_2026": "Arlington Heights, IL USA",
    "epa": {
-    "registered": 35,
+    "registered": 36,
     "with_epa": 33,
     "max": 169.77,
     "top8_avg": 131.97,
@@ -6791,6 +6956,11 @@
     },
     {
      "team": 12256,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12580,
      "name": "",
      "epa": null
     }
@@ -7014,20 +7184,20 @@
    "location": "St. Paul, MN USA",
    "date_start": "3/24/2027",
    "date_range": "3/24 to 3/27",
-   "capacity": 46,
-   "registered": 46,
+   "capacity": 47,
+   "registered": 47,
    "status": "unchanged_venue_moved",
    "data_status": "registered",
    "week_2026": 4,
    "location_2026": "Minneapolis, MN USA",
    "epa": {
-    "registered": 46,
-    "with_epa": 44,
+    "registered": 47,
+    "with_epa": 45,
     "max": 176.73,
     "top8_avg": 94.64,
-    "top24_avg": 61.3,
-    "mean": 41.55,
-    "median": 33.81
+    "top24_avg": 61.6,
+    "mean": 41.46,
+    "median": 35.42
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -7130,6 +7300,11 @@
      "team": 3407,
      "name": "Wild Cards",
      "epa": 38.83
+    },
+    {
+     "team": 8878,
+     "name": "ArrowBot",
+     "epa": 37.4
     },
     {
      "team": 3454,
@@ -7271,18 +7446,18 @@
    "date_start": "3/24/2027",
    "date_range": "3/24 to 3/27",
    "capacity": 48,
-   "registered": 38,
+   "registered": 40,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 7,
    "location_2026": "Albany, NY USA",
    "epa": {
-    "registered": 38,
-    "with_epa": 37,
+    "registered": 40,
+    "with_epa": 39,
     "max": 263.33,
     "top8_avg": 136.2,
-    "top24_avg": 84.74,
-    "mean": 63.58,
+    "top24_avg": 85.94,
+    "mean": 62.64,
     "median": 45.73
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
@@ -7356,6 +7531,11 @@
      "team": 2791,
      "name": "Shaker Robotics",
      "epa": 65.05
+    },
+    {
+     "team": 9624,
+     "name": "Dynamiques 9624",
+     "epa": 64.61
     },
     {
      "team": 7605,
@@ -7438,6 +7618,11 @@
      "epa": 28.97
     },
     {
+     "team": 11339,
+     "name": "Cibatronic",
+     "epa": 25.83
+    },
+    {
      "team": 3004,
      "name": "Bx Quixote",
      "epa": 25.71
@@ -7487,13 +7672,13 @@
    "date_start": "3/24/2027",
    "date_range": "3/24 to 3/27",
    "capacity": 48,
-   "registered": 37,
+   "registered": 38,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 5,
    "location_2026": "Cincinnati, OH USA",
    "epa": {
-    "registered": 37,
+    "registered": 38,
     "with_epa": 36,
     "max": 203.93,
     "top8_avg": 114.53,
@@ -7685,6 +7870,11 @@
     },
     {
      "team": 490,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 4866,
      "name": "",
      "epa": null
     }
@@ -7944,13 +8134,13 @@
    "date_start": "3/26/2027",
    "date_range": "3/26 to 3/28",
    "capacity": 56,
-   "registered": 56,
+   "registered": 54,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 1,
    "location_2026": "Başakşehir / İstanbul, 34 Türkiye",
    "epa": {
-    "registered": 56,
+    "registered": 54,
     "with_epa": 39,
     "max": 184.33,
     "top8_avg": 103.57,
@@ -8176,11 +8366,6 @@
      "epa": null
     },
     {
-     "team": 11795,
-     "name": "",
-     "epa": null
-    },
-    {
      "team": 11818,
      "name": "",
      "epa": null
@@ -8232,11 +8417,6 @@
     },
     {
      "team": 12491,
-     "name": "",
-     "epa": null
-    },
-    {
-     "team": 12500,
      "name": "",
      "epa": null
     }
@@ -8636,23 +8816,38 @@
    "location": "Cuiabá, MT Brazil",
    "date_start": "3/29/2027",
    "date_range": "3/29 to 4/1",
-   "capacity": 23,
-   "registered": 18,
+   "capacity": 33,
+   "registered": 29,
    "status": "new_2027",
    "data_status": "registered",
    "week_2026": null,
    "location_2026": null,
    "epa": {
-    "registered": 18,
-    "with_epa": 14,
-    "max": 78.57,
-    "top8_avg": 51.14,
-    "top24_avg": 35.94,
-    "mean": 35.94,
-    "median": 27.83
+    "registered": 29,
+    "with_epa": 23,
+    "max": 197.83,
+    "top8_avg": 90.25,
+    "top24_avg": 45.4,
+    "mean": 45.4,
+    "median": 27.96
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
+    {
+     "team": 1156,
+     "name": "Under Control",
+     "epa": 197.83
+    },
+    {
+     "team": 10291,
+     "name": "MUTUM-X",
+     "epa": 97.52
+    },
+    {
+     "team": 9484,
+     "name": "Robot's District",
+     "epa": 95.5
+    },
     {
      "team": 9047,
      "name": "TECHMAKER ROBOTICS",
@@ -8674,6 +8869,11 @@
      "epa": 61.74
     },
     {
+     "team": 9487,
+     "name": "KRYPTON FRC",
+     "epa": 60.43
+    },
+    {
      "team": 9168,
      "name": "AGROBOT",
      "epa": 44.6
@@ -8684,6 +8884,11 @@
      "epa": 38.15
     },
     {
+     "team": 10917,
+     "name": "M.A.P.L.E.",
+     "epa": 34.58
+    },
+    {
      "team": 10019,
      "name": "SESI SENAI MINERSKILLS",
      "epa": 27.96
@@ -8692,6 +8897,11 @@
      "team": 9603,
      "name": "MTECH",
      "epa": 27.7
+    },
+    {
+     "team": 9604,
+     "name": "TUIUTECH",
+     "epa": 27.68
     },
     {
      "team": 7033,
@@ -8709,6 +8919,11 @@
      "epa": 19.02
     },
     {
+     "team": 8882,
+     "name": "INFINITY BR",
+     "epa": 18.48
+    },
+    {
      "team": 10297,
      "name": "PANTANALBOTS",
      "epa": 10.31
@@ -8724,12 +8939,32 @@
      "epa": 7.3
     },
     {
+     "team": 6902,
+     "name": "STRIKE",
+     "epa": 5.58
+    },
+    {
+     "team": 9614,
+     "name": "ROBOSSAUROS",
+     "epa": 3.38
+    },
+    {
      "team": 10299,
      "name": "",
      "epa": null
     },
     {
+     "team": 11812,
+     "name": "",
+     "epa": null
+    },
+    {
      "team": 12100,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12119,
      "name": "",
      "epa": null
     },
@@ -8752,20 +8987,20 @@
    "location": "West Palm Beach, FL USA",
    "date_start": "3/31/2027",
    "date_range": "3/31 to 4/3",
-   "capacity": 43,
-   "registered": 42,
+   "capacity": 48,
+   "registered": 45,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 6,
    "location_2026": "Coral Gables, FL USA",
    "epa": {
-    "registered": 42,
-    "with_epa": 36,
+    "registered": 45,
+    "with_epa": 39,
     "max": 196.87,
-    "top8_avg": 134.52,
-    "top24_avg": 83.71,
-    "mean": 63.16,
-    "median": 49.95
+    "top8_avg": 137.17,
+    "top24_avg": 86.79,
+    "mean": 62.51,
+    "median": 46.86
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -8798,6 +9033,11 @@
      "team": 386,
      "name": "Team Voltage",
      "epa": 111.04
+    },
+    {
+     "team": 744,
+     "name": "Shark Attack",
+     "epa": 108.55
     },
     {
      "team": 3932,
@@ -8890,6 +9130,11 @@
      "epa": 34.57
     },
     {
+     "team": 11474,
+     "name": "SEED Bulldogs Byte!",
+     "epa": 34.5
+    },
+    {
      "team": 1523,
      "name": "MARS (Mega Awesome Robotic Systems)",
      "epa": 29.63
@@ -8933,6 +9178,11 @@
      "team": 2641,
      "name": "Pittsburgh Central Catholic Robotics",
      "epa": 22.85
+    },
+    {
+     "team": 7833,
+     "name": "FALCONS",
+     "epa": 20.97
     },
     {
      "team": 7431,
@@ -8988,20 +9238,20 @@
    "location": "Westwego, LA USA",
    "date_start": "3/31/2027",
    "date_range": "3/31 to 4/3",
-   "capacity": 55,
-   "registered": 55,
+   "capacity": 58,
+   "registered": 58,
    "status": "unchanged_venue_moved",
    "data_status": "registered",
    "week_2026": 5,
    "location_2026": "Kenner, LA USA",
    "epa": {
-    "registered": 55,
-    "with_epa": 45,
+    "registered": 58,
+    "with_epa": 46,
     "max": 256.51,
     "top8_avg": 156.99,
     "top24_avg": 88.6,
-    "mean": 56.6,
-    "median": 36.11
+    "mean": 55.62,
+    "median": 35.2
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -9206,6 +9456,11 @@
      "epa": 13.56
     },
     {
+     "team": 11342,
+     "name": "StingVille Robotics Team",
+     "epa": 11.64
+    },
+    {
      "team": 5863,
      "name": "Hypercubed",
      "epa": 11.22
@@ -9256,6 +9511,11 @@
      "epa": null
     },
     {
+     "team": 11983,
+     "name": "",
+     "epa": null
+    },
+    {
      "team": 11997,
      "name": "",
      "epa": null
@@ -9267,6 +9527,11 @@
     },
     {
      "team": 12016,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12029,
      "name": "",
      "epa": null
     },
@@ -10037,20 +10302,20 @@
    "location": "Suffern, NY USA",
    "date_start": "3/31/2027",
    "date_range": "3/31 to 4/3",
-   "capacity": 45,
-   "registered": 45,
+   "capacity": 47,
+   "registered": 46,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 3,
    "location_2026": "Suffern, NY USA",
    "epa": {
-    "registered": 45,
-    "with_epa": 42,
+    "registered": 46,
+    "with_epa": 43,
     "max": 222.46,
     "top8_avg": 146.06,
     "top24_avg": 91.52,
-    "mean": 60.77,
-    "median": 43.89
+    "mean": 59.74,
+    "median": 43.6
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -10190,14 +10455,14 @@
      "epa": 33.83
     },
     {
+     "team": 5806,
+     "name": "Basement Lions",
+     "epa": 30.03
+    },
+    {
      "team": 7730,
      "name": "uNReal",
      "epa": 26.38
-    },
-    {
-     "team": 11339,
-     "name": "Cibatronic",
-     "epa": 25.83
     },
     {
      "team": 3171,
@@ -10250,6 +10515,11 @@
      "epa": 12.55
     },
     {
+     "team": 10452,
+     "name": "RoboLions",
+     "epa": 12.25
+    },
+    {
      "team": 5123,
      "name": "Mechadogs",
      "epa": 11.4
@@ -10289,19 +10559,19 @@
    "date_start": "4/2/2027",
    "date_range": "4/2 to 4/4",
    "capacity": 51,
-   "registered": 51,
+   "registered": 48,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 4,
    "location_2026": "Bakırköy / İstanbul, 34 Türkiye",
    "epa": {
-    "registered": 51,
-    "with_epa": 29,
+    "registered": 48,
+    "with_epa": 28,
     "max": 75.31,
-    "top8_avg": 48.71,
-    "top24_avg": 33.51,
-    "mean": 29.15,
-    "median": 29.35
+    "top8_avg": 45.79,
+    "top24_avg": 31.58,
+    "mean": 28.07,
+    "median": 29.16
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -10309,11 +10579,6 @@
      "team": 4972,
      "name": "BORUSAN ROBOTICS",
      "epa": 75.31
-    },
-    {
-     "team": 7536,
-     "name": "ANKA ROBOTICS",
-     "epa": 59.25
     },
     {
      "team": 8182,
@@ -10481,11 +10746,6 @@
      "epa": null
     },
     {
-     "team": 11899,
-     "name": "",
-     "epa": null
-    },
-    {
      "team": 11914,
      "name": "",
      "epa": null
@@ -10531,11 +10791,6 @@
      "epa": null
     },
     {
-     "team": 12448,
-     "name": "",
-     "epa": null
-    },
-    {
      "team": 12455,
      "name": "",
      "epa": null
@@ -10570,13 +10825,13 @@
    "date_start": "4/2/2027",
    "date_range": "4/2 to 4/4",
    "capacity": 53,
-   "registered": 53,
+   "registered": 52,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 4,
    "location_2026": "Bakırköy / İstanbul, 34 Türkiye",
    "epa": {
-    "registered": 53,
+    "registered": 52,
     "with_epa": 26,
     "max": 206.45,
     "top8_avg": 75.81,
@@ -10732,11 +10987,6 @@
      "epa": null
     },
     {
-     "team": 11756,
-     "name": "",
-     "epa": null
-    },
-    {
      "team": 11758,
      "name": "",
      "epa": null
@@ -10861,13 +11111,13 @@
    "date_start": "3/31/2027",
    "date_range": "3/31 to 4/3",
    "capacity": 32,
-   "registered": 29,
+   "registered": 30,
    "status": "new_2027",
    "data_status": "registered",
    "week_2026": null,
    "location_2026": null,
    "epa": {
-    "registered": 29,
+    "registered": 30,
     "with_epa": 21,
     "max": 213.97,
     "top8_avg": 121.92,
@@ -10981,6 +11231,11 @@
      "team": 8584,
      "name": "Infinity Robotics",
      "epa": 11.86
+    },
+    {
+     "team": 4865,
+     "name": "",
+     "epa": null
     },
     {
      "team": 11717,
@@ -11307,20 +11562,20 @@
    "location": "Denver, CO USA",
    "date_start": "4/7/2027",
    "date_range": "4/7 to 4/10",
-   "capacity": 38,
-   "registered": 38,
+   "capacity": 42,
+   "registered": 42,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 6,
    "location_2026": "Denver, CO USA",
    "epa": {
-    "registered": 38,
-    "with_epa": 38,
+    "registered": 42,
+    "with_epa": 42,
     "max": 230.05,
     "top8_avg": 168.53,
-    "top24_avg": 92.88,
-    "mean": 67.09,
-    "median": 43.52
+    "top24_avg": 99.07,
+    "mean": 67.51,
+    "median": 43.8
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -11365,9 +11620,19 @@
      "epa": 119.06
     },
     {
+     "team": 8839,
+     "name": "Shoshone Robotics",
+     "epa": 113.0
+    },
+    {
      "team": 1339,
      "name": "Angelbotics",
      "epa": 106.45
+    },
+    {
+     "team": 9726,
+     "name": "Notus Pirates",
+     "epa": 103.63
     },
     {
      "team": 4068,
@@ -11420,6 +11685,11 @@
      "epa": 47.18
     },
     {
+     "team": 3288,
+     "name": "Punchers",
+     "epa": 40.41
+    },
+    {
      "team": 2083,
      "name": "Team Blitz",
      "epa": 39.85
@@ -11463,6 +11733,11 @@
      "team": 2945,
      "name": "Steel Mustangs",
      "epa": 29.71
+    },
+    {
+     "team": 4585,
+     "name": "Husky Robotics",
+     "epa": 29.06
     },
     {
      "team": 10686,
@@ -11800,9 +12075,9 @@
     "with_epa": 39,
     "max": 259.05,
     "top8_avg": 177.83,
-    "top24_avg": 91.58,
-    "mean": 65.06,
-    "median": 35.89
+    "top24_avg": 93.99,
+    "mean": 66.63,
+    "median": 40.06
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -11845,6 +12120,11 @@
      "team": 1939,
      "name": "THE KUHNIGHTS",
      "epa": 109.86
+    },
+    {
+     "team": 2220,
+     "name": "Blue Twilight",
+     "epa": 91.07
     },
     {
      "team": 5126,
@@ -11932,11 +12212,6 @@
      "epa": 31.58
     },
     {
-     "team": 11171,
-     "name": "Hi Gear",
-     "epa": 29.78
-    },
-    {
      "team": 7064,
      "name": "Voltron Robotics",
      "epa": 29.03
@@ -12015,20 +12290,20 @@
    "location": "New York, NY USA",
    "date_start": "4/5/2027",
    "date_range": "4/5 to 4/7",
-   "capacity": 35,
-   "registered": 35,
+   "capacity": 39,
+   "registered": 37,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 6,
    "location_2026": "New York, NY USA",
    "epa": {
-    "registered": 35,
-    "with_epa": 30,
+    "registered": 37,
+    "with_epa": 32,
     "max": 263.33,
-    "top8_avg": 162.84,
-    "top24_avg": 82.79,
-    "mean": 68.34,
-    "median": 35.66
+    "top8_avg": 175.66,
+    "top24_avg": 91.65,
+    "mean": 71.81,
+    "median": 40.16
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -12036,6 +12311,11 @@
      "team": 1796,
      "name": "RoboTigers",
      "epa": 263.33
+    },
+    {
+     "team": 3015,
+     "name": "Ranger Robotics",
+     "epa": 205.35
     },
     {
      "team": 117,
@@ -12101,6 +12381,11 @@
      "team": 11173,
      "name": "STAR FORCE",
      "epa": 46.53
+    },
+    {
+     "team": 5515,
+     "name": "Blue Power Robotics",
+     "epa": 42.5
     },
     {
      "team": 191,
@@ -12467,20 +12752,20 @@
    "location": "Tulsa, OK USA",
    "date_start": "4/7/2027",
    "date_range": "4/7 to 4/10",
-   "capacity": 39,
-   "registered": 39,
+   "capacity": 41,
+   "registered": 41,
    "status": "week_changed",
    "data_status": "registered",
    "week_2026": 5,
    "location_2026": "Tulsa, OK USA",
    "epa": {
-    "registered": 39,
-    "with_epa": 39,
+    "registered": 41,
+    "with_epa": 41,
     "max": 285.04,
     "top8_avg": 164.03,
     "top24_avg": 94.17,
-    "mean": 68.33,
-    "median": 49.36
+    "mean": 65.97,
+    "median": 46.46
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -12660,9 +12945,19 @@
      "epa": 26.2
     },
     {
+     "team": 5098,
+     "name": "STING - R",
+     "epa": 21.32
+    },
+    {
      "team": 31,
      "name": "Jenks Prime Movers",
      "epa": 21.11
+    },
+    {
+     "team": 9472,
+     "name": "K2C",
+     "epa": 18.7
     },
     {
      "team": 8711,
@@ -12688,7 +12983,7 @@
    "location": "Dorval, QC Canada",
    "date_start": "4/7/2027",
    "date_range": "4/7 to 4/10",
-   "capacity": 35,
+   "capacity": 38,
    "registered": 35,
    "status": "unchanged",
    "data_status": "registered",
@@ -12890,19 +13185,19 @@
    "date_start": "4/9/2027",
    "date_range": "4/9 to 4/11",
    "capacity": 39,
-   "registered": 37,
+   "registered": 36,
    "status": "new_2027",
    "data_status": "registered",
    "week_2026": null,
    "location_2026": null,
    "epa": {
-    "registered": 37,
-    "with_epa": 24,
+    "registered": 36,
+    "with_epa": 23,
     "max": 120.7,
     "top8_avg": 73.87,
-    "top24_avg": 41.38,
-    "mean": 41.38,
-    "median": 32.98
+    "top24_avg": 41.86,
+    "mean": 41.86,
+    "median": 34.57
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -12970,11 +13265,6 @@
      "team": 11240,
      "name": "Rotatech",
      "epa": 31.38
-    },
-    {
-     "team": 11022,
-     "name": "RISING STAR ROBOTIC TEAM",
-     "epa": 30.47
     },
     {
      "team": 6874,
@@ -13100,20 +13390,20 @@
    "location": "Tallahassee, FL USA",
    "date_start": "4/15/2027",
    "date_range": "4/15 to 4/18",
-   "capacity": 46,
-   "registered": 46,
+   "capacity": 47,
+   "registered": 47,
    "status": "unchanged",
    "data_status": "registered",
    "week_2026": 7,
    "location_2026": "Tallahassee, FL USA",
    "epa": {
-    "registered": 46,
-    "with_epa": 41,
+    "registered": 47,
+    "with_epa": 42,
     "max": 181.33,
     "top8_avg": 118.5,
-    "top24_avg": 73.3,
-    "mean": 49.11,
-    "median": 31.76
+    "top24_avg": 74.78,
+    "mean": 49.48,
+    "median": 32.31
    },
    "epa_source": "2026 赛季各队 EPA（Statbotics）",
    "teams": [
@@ -13186,6 +13476,11 @@
      "team": 5472,
      "name": "The Wyld Stallyns",
      "epa": 66.4
+    },
+    {
+     "team": 6722,
+     "name": "LED Robotics",
+     "epa": 64.83
     },
     {
      "team": 4118,
@@ -13492,14 +13787,14 @@
    "location": "Buffalo, NY USA",
    "date_start": "4/14/2027",
    "date_range": "4/14 to 4/17",
-   "capacity": 36,
-   "registered": 36,
+   "capacity": 40,
+   "registered": 40,
    "status": "new_2027",
    "data_status": "registered",
    "week_2026": null,
    "location_2026": null,
    "epa": {
-    "registered": 36,
+    "registered": 40,
     "with_epa": 35,
     "max": 215.94,
     "top8_avg": 139.39,
@@ -13686,6 +13981,26 @@
     },
     {
      "team": 11720,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12399,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12400,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12501,
+     "name": "",
+     "epa": null
+    },
+    {
+     "team": 12530,
      "name": "",
      "epa": null
     }
